@@ -12,14 +12,15 @@
     <application
         android:allowBackup="false"
         android:requestLegacyExternalStorage="true"
-        android:supportsRtl="true"
-        android:theme="@style/AppTheme">
+        android:supportsRtl="true">
         <activity
             android:name=".scan.ScanActivity"
-            android:launchMode="singleTask" />
+            android:launchMode="singleTask"
+            android:theme="@style/EdgeDetectionTheme" />
         <activity
             android:name=".crop.CropActivity"
-            android:launchMode="singleTask"/>
+            android:launchMode="singleTask"
+            android:theme="@style/EdgeDetectionTheme" />
     </application>
 
 </manifest>

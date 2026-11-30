@@ -33,7 +33,11 @@ abstract class BaseActivity : AppCompatActivity() {
         ViewCompat.requestApplyInsets(rootContainer)
 
         val toolbar = findViewById<Toolbar>(R.id.toolbar)
-        setSupportActionBar(toolbar)
+        if (supportActionBar == null) {
+            setSupportActionBar(toolbar)
+        } else {
+            toolbar.visibility = android.view.View.GONE
+        }
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
 
         val contentContainer = findViewById<FrameLayout>(R.id.content_container)
